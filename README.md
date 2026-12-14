@@ -57,10 +57,10 @@ Created a two-page interactive dashboard:
 ## Dashboard Screenshots
 
 ### Business Overview
-![Business Overview](Screenshots/business-overview.png)
+![Business Overview](C:\Users\Lenovo\Desktop\Olist_Ecommerce_Analyses\Screenshots\business_overview.png)
 
 ### Delivery & Customer Experience
-![Delivery Analysis](Screenshots/delivery-analysis.png)
+![Delivery Analysis](C:\Users\Lenovo\Desktop\Olist_Ecommerce_Analyses\Screenshots\delivery_analysis.png)
 
 ## Dataset
 Source: Brazilian E-Commerce Public Dataset by Olist
