@@ -57,7 +57,7 @@ Created a two-page interactive dashboard:
 ## Dashboard Screenshots
 
 ### Business Overview
-![Business Overview](C:\Users\Lenovo\Desktop\Olist_Ecommerce_Analyses\Screenshots\business_overview.png)
+![Business Overview](Screenshots/business_overview.png)
 
 ### Delivery & Customer Experience
 ![Delivery Analysis](C:\Users\Lenovo\Desktop\Olist_Ecommerce_Analyses\Screenshots\delivery_analysis.png)
